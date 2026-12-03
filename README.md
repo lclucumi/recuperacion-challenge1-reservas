@@ -7,7 +7,7 @@ Este proyecto contiene una aplicación Java inicial para el reto individual de D
 Necesitas JDK 17 o superior, Git y acceso a GitHub. Abre una terminal en la raíz de este proyecto. Los comandos siguientes funcionan en macOS, Linux y PowerShell de Windows:
 
 ```text
-javac -encoding UTF-8 -d out src/*.java
+javac -encoding UTF-8 -d out src/Reserva.java src/ServicioReservas.java src/Main.java
 java -cp out Main
 ```
 
